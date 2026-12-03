@@ -1,16 +1,21 @@
-## Hi there 👋
+# Amir Hossein Marashi Zadeh
 
-<!--
-**amirmarashi2/amirmarashi2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Network, Security & IT Infrastructure Engineer**
 
-Here are some ideas to get you started:
+I work on network infrastructure, security and operational reliability for businesses. My experience includes configuring firewalls, connecting branch offices, segmenting networks, deploying virtual servers and supporting VoIP systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of focus
+
+- **Network security:** FortiGate, pfSense, access policies and remote-access VPNs
+- **Routing and switching:** Cisco, MikroTik, VLANs and site-to-site connectivity
+- **Infrastructure:** Linux, VMware ESXi and Proxmox
+- **Voice:** Issabel, IP telephony and voice VLANs
+
+## Selected work
+
+- **Network automation lab:** [confi](https://github.com/amirmarashi2/confi) explores a local AI assistant for network operations. Device responses and network actions are simulated; it does not connect to real devices.
+- **Infrastructure case studies:** My [website](https://amirmarashi.ir/#projects) describes work involving firewall deployment, branch connectivity, network segmentation and VoIP.
+
+## Connect
+
+[Website](https://amirmarashi.ir/) · [LinkedIn](https://www.linkedin.com/in/amirhosseinmarashi/)
